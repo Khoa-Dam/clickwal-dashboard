@@ -1,0 +1,5 @@
+{
+  "name": "ClickWal Dashboard",
+  "description": "A sophisticated developer dashboard for Sui and Walrus protocol management, featuring network status, real-time activity feeds, and resource tracking.",
+  "requestFramePermissions": []
+}
